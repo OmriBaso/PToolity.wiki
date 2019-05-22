@@ -1,5 +1,7 @@
 Welcome to the PToolity wiki!
 
+**I DONT TAKE ANY RESPONSIBILITY ABOUT YOUR ACTIONS USING MY TOOLS - I CREATED THEM FOR EDUCATIONAL PURPOSES ONLY**
+
 **ARP Tools - the ARP_Poison V1**
 the ARPv1 is the most basic ARP Poison program i created - the V2 on the other hand
 isn't done it - but the goal is to create a program that tracks the user even if he changes his IP 
